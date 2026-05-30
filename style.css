@@ -1,0 +1,309 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Bitcount+Grid+Single:wght@100..900&family=Bitcount+Prop+Single+Ink:wght@100..900&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Epunda+Slab:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jaro:opsz@6..72&family=Jersey+15&family=Karla:ital,wght@0,200..800;1,200..800&family=Libertinus+Keyboard&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Paytone+One&family=Playwrite+GB+J+Guides:ital@0;1&family=Raleway:ital,wght@0,100..900;1,100..900&family=Ribeye&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik+80s+Fade&family=Rubik+Gemstones&family=Rubik+Storm&family=Russo+One&family=Tangerine:wght@400;700&family=Tiny5&family=UnifrakturMaguntia&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Bitcount+Grid+Single:wght@100..900&family=Bitcount+Prop+Single+Ink:wght@100..900&family=Epunda+Slab:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jaro:opsz@6..72&family=Jersey+15&family=Karla:ital,wght@0,200..800;1,200..800&family=Libertinus+Keyboard&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playwrite+GB+J+Guides:ital@0;1&family=Raleway:ital,wght@0,100..900;1,100..900&family=Ribeye&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik+80s+Fade&family=Rubik+Bubbles&family=Rubik+Gemstones&family=Russo+One&family=Tangerine:wght@400;700&family=Tiny5&family=UnifrakturMaguntia&display=swap');
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+header{
+    background:#8b0000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+}
+
+nav{
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffd700;
+}
+
+.back-fon{
+    background-image: url(./theater-8569119_1280\ 1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 710px;
+}
+
+.welcome{
+    font-size: 31px;
+    font-style: italic;
+    font-weight: 400;
+    padding: 15px;
+    background: linear-gradient(to right, #771A1A, #D81717);
+    color: #FF8400;
+    width: 450px;
+    border-radius: 25px;
+    position: relative;
+    top:35px;
+    text-shadow: 4px 4px 10px black;
+}
+
+table{
+    border: 4px solid black;
+    margin-top: 70px;
+    background-color: #FF0000;
+    border-collapse: collapse;
+    margin-left: 35px;
+}
+
+td{
+    border: 4px solid black;
+    height: 100px;
+}
+
+
+.our{
+    font-size: 31px;
+    font-weight: 400;
+    font-style: italic;
+    padding: 10px;
+    text-shadow: 4px 4px 10px black;
+}
+
+.our1{
+   font-size: 31px;
+    font-weight: 400;
+    font-style: italic;
+    padding: 10px;
+    text-shadow: 4px 4px 10px black;
+    background:linear-gradient(to right, #FF0000, #460000); 
+}
+
+ul{
+    list-style: url('./Polygon\ 5.png');
+    margin-left: 50px;
+    margin-top: 25px;
+}
+
+li{
+    margin-top: 15px;
+    border-bottom: 2px solid #22FF00D9;
+    width: 263px;
+    margin-top: 30px;
+    font-weight: 400;
+    font-style: italic;
+    font-size: 16px;
+}
+
+.it{
+    margin-bottom: 20px;
+}
+
+.my{
+    font-weight: 400;
+    font-style: italic;
+    font-size: 24px;
+    background: linear-gradient(to right, #FF0000, #460000);
+}
+
+.mark{
+    text-align: center;
+    margin-left: 608px;
+    display: inline;
+}
+
+.mark::after{
+    content: url(./Star\ 4.png);
+    
+}
+span::after{
+    content: url(./Star\ 4.png);
+    
+}
+
+.l{
+    display: inline-block;
+    background: linear-gradient(to right, #FF0000, #460000);
+    padding: 15px;
+    border: 4px solid black;
+
+
+}
+
+footer{
+    background-color: #CB1E1E;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content2{
+    grid-template-columns: 50% 50%;
+    grid-template-rows: 50% 50%;
+    width: 100%;
+    height: 650px;
+}
+
+.first{
+    width: 50%;
+}
+
+.second{
+    width: 50%;
+}
+
+.third{
+    width: 100%;
+}
+
+
+
+.grid-container {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+    
+    grid-template-rows: 1fr auto auto auto;
+
+    gap: 0px; 
+    width: 100%;
+
+
+}
+
+.grid-item {
+    position: relative;
+    overflow: hidden;
+
+}
+
+.grid-item img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+.tickets {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+
+.theater {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+
+
+
+
+
+.curtain {
+    grid-column: 1 / 3;
+    grid-row: 3;
+}
+
+.gallery{
+    text-align: center;
+    font-size: 96px;
+    position: relative;
+    top: -800px;
+    z-index: 2;
+    font-family: 'Rubik 80s Fade';
+}
+
+.foor{
+    margin-top: -110px;
+}
+
+.content3{
+    width: 100%;
+    height: 650px;
+    background-image: url('./popcorn-1433327_1280\ 1.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.div2{
+    width: 377px;
+    height: 540px;
+    background: linear-gradient(to bottom , #FF0606, #464646);
+    border-radius: 29px;
+    margin-top: 50px;
+}
+
+.main-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+
+.header1{
+    font-family: 'Rubik Bubbles';
+    font-weight: 100;
+    color: #111;
+    text-align: center;
+}
+
+.pea{
+    color: black;
+    text-align: center;
+}
+
+
+form{
+    margin-left: 40px;
+    margin-top: 20px;
+}
+
+
+label{
+    font-size: 12px;
+    color: black;
+    margin-top: 25px;
+}
+
+.txt1{
+    width: 300px;
+    height: 34px;
+    border-radius: 5px;
+    border: 1px solid white;
+    background: linear-gradient(to right, #C93232, #FF0B0B);
+    margin-bottom:25px ;
+}
+
+.txt2{
+    width: 140px;
+    height: 34px;
+    border-radius: 5px;
+    border: 1px solid white;
+    background: linear-gradient(to right, #C93232, #FF0B0B);
+    margin-bottom:25px ;
+}
+
+.btn{
+    width: 300px;
+    height: 34px;
+    background: linear-gradient(to right, #DB2323, #272523);
+    border: 1px solid white;
+    border-radius: 6px;
+    margin-left: 45px;
+    margin-top: 30px;
+}
+
